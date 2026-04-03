@@ -1,0 +1,1 @@
+{"version":2,"defects":{"ProductTest::testStockAddOK":8,"ProductTest::testStockRemoveOK":8,"ProductTest::testStockAddKO":8,"ProductTest::testRemoveKO":8,"ProductTest::testNoStockKO":8},"times":{"ProductTest::testStockAddOK":0.152,"ProductTest::testStockRemoveOK":0,"ProductTest::testStockAddKO":0.03,"ProductTest::testRemoveKO":0,"ProductTest::testNoStockKO":0}}
